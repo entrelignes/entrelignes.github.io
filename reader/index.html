@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'sha256-jo5zqd+D1nLQwJQzBqE8qcLJM2YrO8qCH8XNb2OO344='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self';"
+    />
+    <script>
+      if (location.origin && location.origin !== "null" && !location.pathname.endsWith("/") && !/\.html?$/i.test(location.pathname)) {
+        const safePath = "/" + location.pathname.replace(/^\/+/, "") + "/";
+        const next = new URL(safePath + location.search + location.hash, location.origin);
+        if (next.origin === location.origin) location.replace(next.href);
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#15181b" media="(prefers-color-scheme: dark)" />
+    <title>Entrelignes Reader</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Entrelignes Reader needs JavaScript to open .elbook packages.</noscript>
+    <script type="module" src="./boot.js"></script>
+  </body>
+</html>

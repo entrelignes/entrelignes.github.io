@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Entrelignes Reader">
+  <rect width="128" height="128" rx="26" fill="#2b6a9e" />
+  <g fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 36c10-4 22-4 32 2v58c-10-6-22-6-32-2z" />
+    <path d="M96 36c-10-4-22-4-32 2v58c10-6 22-6 32-2z" />
+    <path d="M54 38v58" />
+  </g>
+  <g fill="none" stroke="#bfe3ff" stroke-width="6" stroke-linecap="round">
+    <path d="M64 50a18 18 0 0 1 0 28" />
+    <path d="M78 42a32 32 0 0 1 0 44" />
+    <path d="M92 34a46 46 0 0 1 0 60" opacity="0.75" />
+  </g>
+</svg>

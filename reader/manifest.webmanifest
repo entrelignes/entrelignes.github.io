@@ -1,0 +1,24 @@
+{
+  "name": "Entrelignes Reader",
+  "short_name": "Entrelignes",
+  "description": "Offline reader and player for Entrelignes .elbook packages",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#f6f4ef",
+  "theme_color": "#2b6a9e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
